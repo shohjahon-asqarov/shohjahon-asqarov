@@ -21,7 +21,7 @@ I build production web platforms end to end: clean architecture, fast interfaces
 - **Abix** — CRM + LMS for education centers, built at Abix Agency.
 - **Tortamiz** — brand tug-of-war with a Telegram Mini App and live duels (Next.js, Prisma)
 - **[Rassom AI](https://rassom-ai.uz)** — AI image generation with a Telegram Web App
-- **[Git Ustasi](https://gitustasi.uz)** — platform that simplifies Git & GitHub workflows
+- **[Git Ustasi](https://gitustasi.vercel.app)** — platform that simplifies Git & GitHub workflows
 
 ## Impact
 
