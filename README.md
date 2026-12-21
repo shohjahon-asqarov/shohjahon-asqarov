@@ -18,7 +18,7 @@ I build production web platforms end to end: clean architecture, fast interfaces
 ## Selected work
 
 - **[Pixel Park](https://pixelpark.uz)** — kids entertainment-park platform: NestJS + Prisma API, Next.js dashboard, Flutter app and POS, staff PWA; 60+ API modules — features include wallets, Click and Payme payments, 1C ERP sync, turnstile access, a kids' marketplace and a 3D multiplayer park.
-- **Abix** — CRM + LMS for education centers, built at Abix Agency.
+- **[Abix](https://abix-landing.vercel.app)** — CRM + LMS for education centers, built at Abix Agency.
 - **Tortamiz** — brand tug-of-war with a Telegram Mini App and live duels (Next.js, Prisma)
 - **[Rassom AI](https://rassom-ai.uz)** — AI image generation with a Telegram Web App
 - **[Git Ustasi](https://gitustasi.vercel.app)** — platform that simplifies Git & GitHub workflows
