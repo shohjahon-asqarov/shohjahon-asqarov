@@ -1,36 +1,48 @@
-<div align="center">
+[![Shohjahon Asqarov — Full-Stack Software Engineer](./assets/signal.svg)](https://shohjahon-arcade.vercel.app)
 
-# Shohjahon Asqarov
+**Full-Stack Software Engineer at Mediapark Group** · Founder of Abix Agency · Tashkent, Uzbekistan
 
-**Software Engineer @ Mediapark · React, Next.js, TypeScript, NestJS**
-4+ years of experience · Tashkent, Uzbekistan
+[Interactive portfolio](https://shohjahon-arcade.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shohjahon-asqarov/) · [LeetCode](https://leetcode.com/u/shoxjahon_asqarov/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/shohjahon-asqarov)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/shoxjahon_asqarov/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/shohjahon_dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=flat-square&logo=vercel&logoColor=white)](https://shohjahon-dev.uz)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shohjahonasqarov.web@gmail.com)
+## From a phone tap to a moving turnstile
 
-</div>
+At [Pixel Park](https://pixelpark.uz), a parent pays on a phone, a child scans a QR code and a gate opens. I build the software on both sides of that gate.
 
-I build production web platforms end to end: clean architecture, fast interfaces, reliable APIs. 4+ years of experience. Currently **Software Engineer at Mediapark Group**, building Pixel Park. Founder of **Abix Agency**, a small team shipping custom software.
+| What a visitor sees | What I built behind it |
+| :--- | :--- |
+| A wallet balance | Atomic balance updates, Click and Payme payments, refunds and 1C ERP synchronization |
+| A QR scan | Entry checks connected to Raspberry Pi and ESP32 turnstiles |
+| A staffed checkout | A shared NestJS API for the Flutter app, desktop POS, staff tools and Next.js dashboard |
+| A character skating across the page | Scroll-driven Three.js scenes tuned for touchscreens and desktop browsers |
 
-## Selected work
+[Watch the 3D walkthrough ↗](https://www.linkedin.com/feed/update/urn:li:activity:7541786168468799490/)
 
-- **[Pixel Park](https://pixelpark.uz)** — kids entertainment-park platform: NestJS + Prisma API, Next.js dashboard, Flutter app and POS, staff PWA; 60+ API modules — features include wallets, Click and Payme payments, 1C ERP sync, turnstile access, a kids' marketplace and a 3D multiplayer park.
-- **[Abix](https://abix-landing.vercel.app)** — CRM + LMS for education centers, built at Abix Agency.
-- **Tortamiz** — brand tug-of-war with a Telegram Mini App and live duels (Next.js, Prisma)
-- **[Rassom AI](https://rassom-ai.uz)** — AI image generation with a Telegram Web App
-- **[Git Ustasi](https://gitustasi.vercel.app)** — platform that simplifies Git & GitHub workflows
+## Inside the build
 
-## Impact
+**[Mediapark City](https://www.linkedin.com/feed/update/urn:li:activity:7537602390401638400/) · 240 products, one photo each**
 
-- **Tijaro.uz** — sole frontend owner, 0 → production in 11 months; Core Web Vitals work made pages ~35% faster
-- **Iqro Agency** — CRM/LMS with 5+ roles and RBAC; Telegram + Google Sheets automation cut manual work ~40%
-- **MBSI School** — feature-based refactor: onboarding 2 weeks → 5 days
+I recreated a two-floor electronics store in a browser. A laptop needs a hinge, a TV needs a stand and a fridge needs depth. I built a pipeline that turns a catalog photo into geometry suited to each product type, then checked all 240 models individually.
 
-## Stack
+**[Abix](https://abix-landing.vercel.app) · One workspace for an education center**
 
-`TypeScript` `React` `Next.js` `Tailwind` `Node.js` `NestJS` `PostgreSQL` `Prisma` `Flutter` `Docker` `GitLab CI/CD` `Claude Code`
+I founded Abix Agency and built a CRM and LMS that follows a student from the first inquiry through enrollment, tuition payments, attendance and assessments.
 
-I also mentor junior developers at **iTech Academy**.
+<details>
+<summary><b>Engineering notes · Three changes that saved teams time</b></summary>
+
+- **Tijaro** — Configurable storefronts cut the time to launch a new store in half.
+- **Iqro Agency** — Google Sheets and Telegram automation reduced manual reporting work by about 40%.
+- **MBSI School** — A feature-based frontend structure cut developer onboarding from about two weeks to five days.
+
+</details>
+
+## Explore the code
+
+- **[Git Ustasi](https://github.com/shohjahon-asqarov/gitustasi)** · Interactive Git lessons and terminal practice for Uzbek-speaking developers. [Try the lessons ↗](https://gitustasi.vercel.app)
+- **[Booking API](https://github.com/shohjahon-asqarov/barbershop-backend)** · Explore appointment creation, status changes and cancellation with Prisma and PostgreSQL.
+
+---
+
+**My toolkit** · TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, Flutter and Three.js.
+
+If you’re working on payment flows, connected devices or 3D interfaces, [let’s compare notes](https://www.linkedin.com/in/shohjahon-asqarov/).
